@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC703FDB-2122-4F58-B928-F059A6D420C4}|Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39.csproj|c:\\temp\\blendet_learning_aufgabe39\\blendet_learning_aufgabe39\\blendet_learning_aufgabe39\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC703FDB-2122-4F58-B928-F059A6D420C4}|Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39.csproj|solutionrelative:blendet_learning_aufgabe39\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC703FDB-2122-4F58-B928-F059A6D420C4}|Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39.csproj|c:\\temp\\blendet_learning_aufgabe39\\blendet_learning_aufgabe39\\blendet_learning_aufgabe39\\components\\albijonselmani.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC703FDB-2122-4F58-B928-F059A6D420C4}|Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39.csproj|solutionrelative:blendet_learning_aufgabe39\\components\\albijonselmani.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Temp\\Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Blendet_Learning_Aufgabe39\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Temp\\Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Blendet_Learning_Aufgabe39\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T17:44:51.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlbijonSelmani.razor",
+              "DocumentMoniker": "C:\\Temp\\Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39\\Components\\AlbijonSelmani.razor",
+              "RelativeDocumentMoniker": "Blendet_Learning_Aufgabe39\\Components\\AlbijonSelmani.razor",
+              "ToolTip": "C:\\Temp\\Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39\\Blendet_Learning_Aufgabe39\\Components\\AlbijonSelmani.razor*",
+              "RelativeToolTip": "Blendet_Learning_Aufgabe39\\Components\\AlbijonSelmani.razor*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T17:44:46.244Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
